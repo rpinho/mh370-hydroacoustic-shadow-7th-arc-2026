@@ -25,6 +25,8 @@ triplet H08S).
   under-blocks graded ridges.
 - This is not a detection study: no source level or noise is modelled.
 
+**DOI:** [10.5281/zenodo.25212037](https://doi.org/10.5281/zenodo.25212037) (v1.0.0; concept DOI 10.5281/zenodo.25212036).
+
 **Status:** not peer-reviewed. Reviewed by a blind clean-room AI referee (Claude): R1 REVISE, addressed in
 [RESPONSE_R1.md](RESPONSE_R1.md); R2 REVISE, addressed in [RESPONSE_R2.md](RESPONSE_R2.md); R3 ACCEPT with non-fatal wording items, addressed in
 [RESPONSE_R3.md](RESPONSE_R3.md). The reports are in `referee/`; the referee prompts are kept with the authors.

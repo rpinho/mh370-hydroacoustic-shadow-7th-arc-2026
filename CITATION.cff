@@ -27,3 +27,4 @@ abstract: >-
   that result is not robust to the model's under-prediction on graded ridges: a uniform x2.85 at 5 Hz already gives a
   dual-station cell at 32.25 S near the Broken Ridge. No shadow claim is made, because the model failed controls in
   both directions. Includes a comparison with an independent team's result. Not peer-reviewed; blind AI referee.
+doi: 10.5281/zenodo.25212037
