@@ -1,0 +1,24 @@
+C2 5.0 {'TL_301p6': np.float64(135.43747884526695), 'TL_302p36': np.float64(146.04283957322377), 'diff': np.float64(10.605360727956821), 'pre_ridge_diff': np.float64(1.6806076829597032), 'passed': np.True_}
+C2 15.0 {'TL_301p6': np.float64(145.76441236951177), 'TL_302p36': np.float64(143.0917068678992), 'diff': np.float64(-2.672705501612569), 'pre_ridge_diff': np.float64(-5.482995074769747), 'passed': np.False_}
+C2b_carlsberg HA01 5.0 {'TL_real': np.float64(138.57645772298463), 'TL_flat': np.float64(132.19787975090202), 'BL': np.float64(6.37857797208261), 'dist_km': 6211.473633031127, 'sill_depth': 1710.0956582097547}
+C2b_carlsberg HA01 15.0 {'TL_real': np.float64(146.23089556178766), 'TL_flat': np.float64(122.95530423385412), 'BL': np.float64(23.27559132793354), 'dist_km': 6211.473633031127, 'sill_depth': 1710.0956582097547}
+C2b_carlsberg HA08S 5.0 {'TL_real': np.float64(460.549998745391), 'TL_flat': np.float64(118.31665574904518), 'BL': np.float64(342.2333429963458), 'dist_km': 1135.1904774055472, 'sill_depth': 5.0}
+C2b_carlsberg HA08S 15.0 {'TL_real': np.float64(460.5506935873616), 'TL_flat': np.float64(117.51103703749524), 'BL': np.float64(343.0396565498663), 'dist_km': 1135.1904774055472, 'sill_depth': 5.0}
+C2c_dec2001 HA01 5.0 {'error': 'SSP grid too shallow'}
+C2c_dec2001 HA01 15.0 {'error': 'SSP grid too shallow'}
+C2c_dec2001 HA08S 5.0 {'error': 'SSP grid too shallow'}
+C2c_dec2001 HA08S 15.0 {'error': 'SSP grid too shallow'}
+C0b H01W_302.36_6500km 5.0 {'BL_default': np.float64(14.70215885965115), 'BL_half': np.float64(8.758480869211809), 'dBL': np.float64(-5.94367799043934), 'class_same': False}
+C0b H01W_302.36_6500km 15.0 {'BL_default': np.float64(12.822156992632472), 'BL_half': np.float64(7.089327126806808), 'dBL': np.float64(-5.732829865825664), 'class_same': False}
+Traceback (most recent call last):
+  File "./controls/c2_c0b.py", line 94, in <module>
+    main()
+    ~~~~^^
+  File "./controls/c2_c0b.py", line 80, in main
+    a = bl_point(st, la, lo, f)
+  File "./controls/c2_c0b.py", line 21, in bl_point
+    rr, zz, tlg = pe.run_pe(env, f, s['depth'], flat=(v == 'flat'), **kw)
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./controls/../src/pe.py", line 22, in run_pe
+    raise ValueError('SSP grid too shallow')
+ValueError: SSP grid too shallow

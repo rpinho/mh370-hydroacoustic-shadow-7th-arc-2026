@@ -1,0 +1,4 @@
+3 jobs, nproc=1, half=True, variants=('real', 'flat')
+1 C0b_H01W_302.36 248s {'5': {'v1': 9.4, 'M1': 12.7, 'M2': 6.0}, '15': {'v1': 6.4, 'M1': 10.6, 'M2': 9.8}}
+2 C0b_H08S_dec2001 ERROR path leaves the bathymetry mosaic (NaN)
+3 C0b_H08S_north1300 51s {'5': {'v1': 307.0, 'M1': 304.4, 'M2': 304.2}, '15': {'v1': 345.8, 'M1': 343.4, 'M2': 362.2}}

@@ -1,0 +1,25 @@
+Break-even uniform multiplier on BL_M2 for a dual-station cell (both HA01 and HA08S >= 20 dB)
+5 Hz: first five cells:
+  x2.85  -32.25S -40 NM  HA01 9.92  HA08S 7.03
+  x4.11  -32.00S +0 NM  HA01 9.69  HA08S 4.87
+  x4.67  -32.25S -20 NM  HA01 4.28  HA08S 8.32
+  x5.57  -32.00S -20 NM  HA01 4.23  HA08S 3.59
+  x6.30  -32.00S +20 NM  HA01 3.18  HA08S 6.33
+15 Hz: first five cells:
+  x4.42  -32.25S -20 NM  HA01 4.53  HA08S 5.40
+  x5.74  -32.00S +20 NM  HA01 3.81  HA08S 3.48
+  x6.77  -32.25S -40 NM  HA01 10.96  HA08S 2.96
+  x11.44  -32.00S +0 NM  HA01 5.35  HA08S 1.75
+  x14.43  -39.75S +20 NM  HA01 1.39  HA08S 1.80
+x2.5: dual 5 Hz 0 [], 15 Hz 0, four-way 0
+x2.85: dual 5 Hz 1 [(-32.25, -40)], 15 Hz 0, four-way 0
+x3: dual 5 Hz 1 [(-32.25, -40)], 15 Hz 0, four-way 0
+x4.4: dual 5 Hz 2 [(-32.25, -40), (-32.0, 0)], 15 Hz 0, four-way 0
+x5: dual 5 Hz 3 [(-32.25, -40), (-32.25, -20), (-32.0, 0)], 15 Hz 1, four-way 1
+x8: dual 5 Hz 5 [(-32.25, -40), (-32.25, -20), (-32.0, -20), (-32.0, 0), (-32.0, 20)], 15 Hz 3, four-way 3
+2.5 HA01 5 2
+2.5 HA01 15 1
+2.5 HA01 either 2
+2.5 HA08S 5 36
+2.5 HA08S 15 26
+2.5 HA08S either 42

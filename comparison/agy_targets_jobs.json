@@ -1,0 +1,212 @@
+[
+ {
+  "id": "agy_N22_HA01",
+  "station": "HA01",
+  "lat": -22.0,
+  "lon": 102.9,
+  "name": "N22"
+ },
+ {
+  "id": "agy_N22_HA08S",
+  "station": "HA08S",
+  "lat": -22.0,
+  "lon": 102.9,
+  "name": "N22"
+ },
+ {
+  "id": "agy_N26_HA01",
+  "station": "HA01",
+  "lat": -26.0,
+  "lon": 100.76,
+  "name": "N26"
+ },
+ {
+  "id": "agy_N26_HA08S",
+  "station": "HA08S",
+  "lat": -26.0,
+  "lon": 100.76,
+  "name": "N26"
+ },
+ {
+  "id": "agy_FB31.9_HA01",
+  "station": "HA01",
+  "lat": -31.9,
+  "lon": 96.23,
+  "name": "FB31.9"
+ },
+ {
+  "id": "agy_FB31.9_HA08S",
+  "station": "HA08S",
+  "lat": -31.9,
+  "lon": 96.23,
+  "name": "FB31.9"
+ },
+ {
+  "id": "agy_FB32.2_HA01",
+  "station": "HA01",
+  "lat": -32.2,
+  "lon": 95.94,
+  "name": "FB32.2"
+ },
+ {
+  "id": "agy_FB32.2_HA08S",
+  "station": "HA08S",
+  "lat": -32.2,
+  "lon": 95.94,
+  "name": "FB32.2"
+ },
+ {
+  "id": "agy_FB32.5_HA01",
+  "station": "HA01",
+  "lat": -32.5,
+  "lon": 95.64,
+  "name": "FB32.5"
+ },
+ {
+  "id": "agy_FB32.5_HA08S",
+  "station": "HA08S",
+  "lat": -32.5,
+  "lon": 95.64,
+  "name": "FB32.5"
+ },
+ {
+  "id": "agy_FB33.7_HA01",
+  "station": "HA01",
+  "lat": -33.7,
+  "lon": 94.39,
+  "name": "FB33.7"
+ },
+ {
+  "id": "agy_FB33.7_HA08S",
+  "station": "HA08S",
+  "lat": -33.7,
+  "lon": 94.39,
+  "name": "FB33.7"
+ },
+ {
+  "id": "agy_FB33.7+30_HA01",
+  "station": "HA01",
+  "lat": -34.04,
+  "lon": 94.83,
+  "name": "FB33.7+30"
+ },
+ {
+  "id": "agy_FB33.7+30_HA08S",
+  "station": "HA08S",
+  "lat": -34.04,
+  "lon": 94.83,
+  "name": "FB33.7+30"
+ },
+ {
+  "id": "agy_UGIB_HA01",
+  "station": "HA01",
+  "lat": -34.23,
+  "lon": 93.79,
+  "name": "UGIB"
+ },
+ {
+  "id": "agy_UGIB_HA08S",
+  "station": "HA08S",
+  "lat": -34.23,
+  "lon": 93.79,
+  "name": "UGIB"
+ },
+ {
+  "id": "agy_FA34.5_HA01",
+  "station": "HA01",
+  "lat": -34.5,
+  "lon": 93.48,
+  "name": "FA34.5"
+ },
+ {
+  "id": "agy_FA34.5_HA08S",
+  "station": "HA08S",
+  "lat": -34.5,
+  "lon": 93.48,
+  "name": "FA34.5"
+ },
+ {
+  "id": "agy_FA34.5+40_HA01",
+  "station": "HA01",
+  "lat": -34.96,
+  "lon": 94.06,
+  "name": "FA34.5+40"
+ },
+ {
+  "id": "agy_FA34.5+40_HA08S",
+  "station": "HA08S",
+  "lat": -34.96,
+  "lon": 94.06,
+  "name": "FA34.5+40"
+ },
+ {
+  "id": "agy_FA35.0_HA01",
+  "station": "HA01",
+  "lat": -35.0,
+  "lon": 92.87,
+  "name": "FA35.0"
+ },
+ {
+  "id": "agy_FA35.0_HA08S",
+  "station": "HA08S",
+  "lat": -35.0,
+  "lon": 92.87,
+  "name": "FA35.0"
+ },
+ {
+  "id": "agy_FA35.6_HA01",
+  "station": "HA01",
+  "lat": -35.6,
+  "lon": 92.11,
+  "name": "FA35.6"
+ },
+ {
+  "id": "agy_FA35.6_HA08S",
+  "station": "HA08S",
+  "lat": -35.6,
+  "lon": 92.11,
+  "name": "FA35.6"
+ },
+ {
+  "id": "agy_FA35.7_HA01",
+  "station": "HA01",
+  "lat": -35.7,
+  "lon": 91.98,
+  "name": "FA35.7"
+ },
+ {
+  "id": "agy_FA35.7_HA08S",
+  "station": "HA08S",
+  "lat": -35.7,
+  "lon": 91.98,
+  "name": "FA35.7"
+ },
+ {
+  "id": "agy_CSIRO_HA01",
+  "station": "HA01",
+  "lat": -35.6,
+  "lon": 92.8,
+  "name": "CSIRO"
+ },
+ {
+  "id": "agy_CSIRO_HA08S",
+  "station": "HA08S",
+  "lat": -35.6,
+  "lon": 92.8,
+  "name": "CSIRO"
+ },
+ {
+  "id": "agy_Ulich_HA01",
+  "station": "HA01",
+  "lat": -37.36,
+  "lon": 89.6,
+  "name": "Ulich"
+ },
+ {
+  "id": "agy_Ulich_HA08S",
+  "station": "HA08S",
+  "lat": -37.36,
+  "lon": 89.6,
+  "name": "Ulich"
+ }
+]

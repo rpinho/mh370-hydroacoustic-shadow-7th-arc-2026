@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "./controls/c0b_series.py", line 21, in <module>
+    rr, zz, tlg = pe.run_pe(env, f, st['depth'], flat=(v == 'flat'), dz=dzf * lam, dr=drf * lam, np_pade=npd)
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./controls/../src/pe.py", line 22, in run_pe
+    raise ValueError('SSP grid too shallow')
+ValueError: SSP grid too shallow

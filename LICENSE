@@ -1,0 +1,18 @@
+Text, figures and code in this repository: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Copyright (c) 2026 Ricardo Pinho.
+
+You are free to share and adapt the material for any purpose, even commercially, as long as you give
+appropriate credit, provide a link to the licence, and indicate if changes were made.
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Data credits (input data are NOT included in this repository, except the small files listed under Included, and
+are not covered by the licence above):
+- Bathymetry: Global Multi-Resolution Topography (GMRT) synthesis, Ryan et al. (2009), Geochem. Geophys. Geosyst.
+  10, Q03014, doi:10.1029/2008GC002332; GMRT GridServer, https://www.gmrt.org (CC BY 4.0).
+- Bathymetry check: NOAA ETOPO1 1 arc-minute global relief, Amante & Eakins (2009), doi:10.7289/V5C8276M, via the
+  NOAA CoastWatch ERDDAP dataset etopo180.
+- Sound speed: World Ocean Atlas 2023 (NOAA NCEI), temperature and salinity, decav, January-March, 1 degree.
+- Hydrophone positions: FDSN station service, network IM (International Monitoring System), via EarthScope.
+- 7th-arc definition: Pinho (2026), doi:10.5281/zenodo.25199355.
+- Parabolic-equation code: pyram (Python port of Collins' RAM), used as a dependency, not redistributed.
+Included: data/stations.json (station positions) and data/arc7_bto18400_alt10p7km.csv (arc points).

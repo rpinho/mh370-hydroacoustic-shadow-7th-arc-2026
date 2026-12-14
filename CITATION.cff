@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "MH370 7th arc: an N x 2D parabolic-equation map of bathymetric path blockage to IMS hydroacoustic stations HA01 and HA08"
+type: software
+version: 1.0.0
+date-released: 2026-12-14
+license: CC-BY-4.0
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+keywords:
+  - MH370
+  - hydroacoustics
+  - parabolic equation
+  - RAM
+  - CTBTO IMS
+  - HA01
+  - HA08
+  - bathymetric blockage
+  - design freeze
+abstract: >-
+  An N x 2D range-dependent parabolic-equation map (RAM via pyram, GMRT ~30 arc-second bathymetry, WOA23
+  January-March sound speed, 5 and 15 Hz, reciprocity) of bathymetric path blockage from 405 cells on MH370's 7th arc
+  (20-40 S, +-40 NM) to the IMS hydrophones H01W (HA01, Cape Leeuwin) and H08S (HA08, Diego Garcia). The design
+  freeze is author-recorded, not externally registered. In this model no cell is shadowed from both stations, but
+  that result is not robust to the model's under-prediction on graded ridges: a uniform x2.85 at 5 Hz already gives a
+  dual-station cell at 32.25 S near the Broken Ridge. No shadow claim is made, because the model failed controls in
+  both directions. Includes a comparison with an independent team's result. Not peer-reviewed; blind AI referee.

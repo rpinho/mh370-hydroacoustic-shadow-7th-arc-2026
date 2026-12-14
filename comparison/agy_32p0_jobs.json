@@ -1,0 +1,16 @@
+[
+ {
+  "id": "agy_FB32.0_HA01",
+  "station": "HA01",
+  "lat": -32.0,
+  "lon": 96.132,
+  "name": "FB32.0"
+ },
+ {
+  "id": "agy_FB32.0_HA08S",
+  "station": "HA08S",
+  "lat": -32.0,
+  "lon": 96.132,
+  "name": "FB32.0"
+ }
+]
