@@ -111,7 +111,7 @@ https://service.earthscope.org/fdsnws/station/1/query?net=IM&sta=H10*&level=chan
 Method: spherical great circle from the wreck (45.9497°S, 59.7728°W) to H10N1 and to H10S1, 601 points
 (~10 km spacing), GMRT PointServer elevation queried for points at 1800-3300 km range
 (https://www.gmrt.org/services/PointServer?latitude=..&longitude=..&format=json). Script:
-/private/tmp/claude-501/s/614076702777/scratchpad/geo.py (scratch). 10 km spacing can miss the true
+geo.py (scratch). 10 km spacing can miss the true
 shallowest point; treat as an upper bound on crest depth.
 
 | Path | Geodesic length | Shallowest sample | Where (range, lat, lon) | Samples shallower than 1000 m |
